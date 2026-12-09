@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.commit451.gimbal.sample"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.commit451.gimbal.sample"
         minSdk = 21
-        targetSdk = 35
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
     }
